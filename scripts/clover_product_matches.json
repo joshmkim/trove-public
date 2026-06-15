@@ -1,0 +1,262 @@
+{
+  "generated_at": "2026-04-25T13:43:19.093Z",
+  "merchant_id": "C5HHKK8ED15W1",
+  "catalog_size": 148,
+  "matched_count": 23,
+  "unmatched_count": 0,
+  "matches": [
+    {
+      "recipe": "Cappuccino (hot) - 6oz milk",
+      "normalized": "Cappuccino (hot)",
+      "matched": {
+        "id": "7AAC3HCCKHTGC",
+        "name": "Cappuccino",
+        "price_cents": 550
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Cappuccino (iced/cold) - 6oz milk",
+      "normalized": "Cappuccino (iced/cold)",
+      "matched": {
+        "id": "7AAC3HCCKHTGC",
+        "name": "Cappuccino",
+        "price_cents": 550
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Latte (hot) - 8oz milk",
+      "normalized": "Latte (hot)",
+      "matched": {
+        "id": "T2H6D2CET5DCY",
+        "name": "Latte",
+        "price_cents": 600
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Latte (iced/cold) - 7oz milk",
+      "normalized": "Latte (iced/cold)",
+      "matched": {
+        "id": "T2H6D2CET5DCY",
+        "name": "Latte",
+        "price_cents": 600
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Vanilla Latte (hot) - 8oz milk",
+      "normalized": "Vanilla Latte (hot)",
+      "matched": {
+        "id": "6CHP6MSGK7EH6",
+        "name": "Vanilla Bean Latte",
+        "price_cents": 650
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "Vanilla Latte (iced) - 7oz milk",
+      "normalized": "Vanilla Latte (iced)",
+      "matched": {
+        "id": "6CHP6MSGK7EH6",
+        "name": "Vanilla Bean Latte",
+        "price_cents": 650
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "Cortado (hot) - 4oz milk",
+      "normalized": "Cortado (hot)",
+      "matched": {
+        "id": "F7FDJNNDNWGE4",
+        "name": "Cortado",
+        "price_cents": 500
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Flat White (hot) - 6oz milk",
+      "normalized": "Flat White (hot)",
+      "matched": {
+        "id": "864VAYT3HKJRC",
+        "name": "Flat White",
+        "price_cents": 550
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "SooSoo Latte (iced) - 125ml milk",
+      "normalized": "SooSoo Latte (iced)",
+      "matched": {
+        "id": "T5F9WHHQZ850E",
+        "name": "SooSoo Latte",
+        "price_cents": 850
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "SooSoo Matcha Latte (iced) - 125ml milk",
+      "normalized": "SooSoo Matcha Latte (iced)",
+      "matched": {
+        "id": "1EDF501PQAMHP",
+        "name": "Soosoo Matcha",
+        "price_cents": 950
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "SooSoo Hojicha Latte (iced) - 125ml milk",
+      "normalized": "SooSoo Hojicha Latte (iced)",
+      "matched": {
+        "id": "VY4Y6HHA05N4G",
+        "name": "Soosoo Hojicha",
+        "price_cents": 900
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "Banana Matcha (iced) - 6oz milk",
+      "normalized": "Banana Matcha (iced)",
+      "matched": {
+        "id": "BYN5TY3WEV43Y",
+        "name": "Banana Matcha",
+        "price_cents": 800
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Banana Matcha (hot) - 9oz milk",
+      "normalized": "Banana Matcha (hot)",
+      "matched": {
+        "id": "BYN5TY3WEV43Y",
+        "name": "Banana Matcha",
+        "price_cents": 800
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Matcha Latte (iced) - 6oz milk",
+      "normalized": "Matcha Latte (iced)",
+      "matched": {
+        "id": "46E19MEKZ5Q3R",
+        "name": "Matcha Latte",
+        "price_cents": 750
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Matcha Latte (hot) - 7oz milk",
+      "normalized": "Matcha Latte (hot)",
+      "matched": {
+        "id": "46E19MEKZ5Q3R",
+        "name": "Matcha Latte",
+        "price_cents": 750
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Banana Matcha Cloud (iced) - 6oz milk",
+      "normalized": "Banana Matcha Cloud (iced)",
+      "matched": {
+        "id": "XK04MFSSE9692",
+        "name": "Banana Matcha Cloud",
+        "price_cents": 950
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Strawberry Milk (iced) - 6oz milk",
+      "normalized": "Strawberry Milk (iced)",
+      "matched": {
+        "id": "GVFE2WP46CB9A",
+        "name": "Strawberry Milk",
+        "price_cents": 650
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Chocolate Milk (iced) - 8oz milk",
+      "normalized": "Chocolate Milk (iced)",
+      "matched": {
+        "id": "JWRK9XN5Z05JR",
+        "name": "Chocolate Milk",
+        "price_cents": 650
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Hot Chocolate Milk (hot) - 8oz milk",
+      "normalized": "Hot Chocolate Milk (hot)",
+      "matched": {
+        "id": "ZS7EZ6T67VEW6",
+        "name": "Hot Chocolate",
+        "price_cents": 650
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "Strawberry Matcha (iced) - 6oz milk",
+      "normalized": "Strawberry Matcha (iced)",
+      "matched": {
+        "id": "B8YA1QQHRZ95A",
+        "name": "Strawberry Matcha",
+        "price_cents": 850
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Hojicha Latte (iced) - 8oz milk",
+      "normalized": "Hojicha Latte (iced)",
+      "matched": {
+        "id": "M84XQQ563NW26",
+        "name": "Hojicha Oat Latte",
+        "price_cents": 700
+      },
+      "confidence": "alias",
+      "score": 1
+    },
+    {
+      "recipe": "Nuroong Latte (iced) - 4oz milk",
+      "normalized": "Nuroong Latte (iced)",
+      "matched": {
+        "id": "C5Q00VKT22MQP",
+        "name": "Nuroong Latte",
+        "price_cents": 850
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    },
+    {
+      "recipe": "Nuroong Latte (hot) - 4oz milk",
+      "normalized": "Nuroong Latte (hot)",
+      "matched": {
+        "id": "C5Q00VKT22MQP",
+        "name": "Nuroong Latte",
+        "price_cents": 850
+      },
+      "confidence": "exact-no-temp",
+      "score": 0.95
+    }
+  ]
+}
